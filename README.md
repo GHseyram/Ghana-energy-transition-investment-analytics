@@ -242,6 +242,7 @@ This is an independent research and professional portfolio project. It does not 
 | 04 — Ghana Solar Market Inputs | Official tariff sources, business tariff comparison and illustrative energy-charge savings | [View notebook](notebooks/04_ghana_solar_market_inputs.ipynb) | [Open in Colab](https://colab.research.google.com/github/GHseyram/Ghana-energy-transition-investment-analytics/blob/main/notebooks/04_ghana_solar_market_inputs.ipynb) |
 | 05 — Ghana Solar Scenario | GHS savings, payback, cash flows, NPV and self-consumption break-even analysis | [View notebook](notebooks/05_ghana_solar_scenario.ipynb) | [Open in Colab](https://colab.research.google.com/github/GHseyram/Ghana-energy-transition-investment-analytics/blob/main/notebooks/05_ghana_solar_scenario.ipynb) |
 | 06 — Ghana–South Africa Comparison | Solar cost, adoption, financing, connection and tariff evidence; preliminary lessons for Ghana | [View notebook](notebooks/06_ghana_south_africa_comparison.ipynb) | [Open in Colab](https://colab.research.google.com/github/GHseyram/Ghana-energy-transition-investment-analytics/blob/main/notebooks/06_ghana_south_africa_comparison.ipynb) |
+| 07 — Ghana Project Evidence | Quotation tracker, supplier outreach and synthetic demand-matching example | [View notebook](notebooks/07_ghana_project_evidence.ipynb) | [Open in Colab](https://colab.research.google.com/github/GHseyram/Ghana-energy-transition-investment-analytics/blob/main/notebooks/07_ghana_project_evidence.ipynb) |
 ## Preliminary findings
 
 The illustrative 100 kWp Ghana solar scenario produces:
